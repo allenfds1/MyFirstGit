@@ -1,0 +1,77 @@
+{
+  "pdf_images/page1_img1.png": {
+    "alt": "LangChain homepage",
+    "caption": "The platform for reliable agents. Tools for every step of the agent development lifecycle – built to unlock powerful AI in production.",
+    "content_md": "- The platform for reliable agents.\n- Tools for every step of the agent development lifecycle.\n- Built to unlock powerful AI in production."
+  },
+  "pdf_images/page2_img1.png": {
+    "alt": "GPT大模型技术实战教程07: GPT最新Chat类模型入门介绍",
+    "caption": "接收不完整信息时的模型表现",
+    "content_md": "- Completion Models\n- Chat Completion Models\n- Chat模型能较好的理解对话意图\n- Completion模型则是根据概率进行补全"
+  },
+  "pdf_images/page2_img2.png": {
+    "alt": "Reddit讨论",
+    "caption": "“太臃肿，依赖太多，维护复杂”",
+    "content_md": ""
+  },
+  "pdf_images/page2_img3.png": {
+    "alt": "Reddit评论",
+    "caption": "“LangChain是我在生活中遇到的最糟糕的库。不一致的抽象，不一致的命名方案，不一致的行为，混乱的错误管理…”",
+    "content_md": "- “抽象混乱、名称不一致，调试困难”\n- 另一条 Reddit 日志中，有开发者直言道：\n  “LangChain is arguably the worst library that I've ever worked in my life. Inconsistent abstractions, inconsistent naming schemas, inconsistent behaviour, confusing error management …”\n- 社区中也出现了类似评价：\n  - “…unnecessary complexity creates a tribalism which hurts the up-and-coming AI ecosystem… Debugging a LangChain error is near impossible, even with verbose=True.”"
+  },
+  "pdf_images/page3_img1.png": {
+    "alt": "文档混乱、更新跟不上代码",
+    "caption": "不少用户在 GitHub Issue 和 Reddit 反馈：",
+    "content_md": ""
+  },
+  "pdf_images/page4_img1.png": {
+    "alt": "LangGraph README",
+    "caption": "Trusted by companies shaping the future of agents – including Klarna, Replit, Elastic, and more – LangGraph is a low-level orchestration framework for building, managing, and deploying long-running, stateful agents.",
+    "content_md": "Trusted by companies shaping the future of agents – including Klarna, Replit, Elastic, and more – LangGraph is a low-level orchestration framework for building, managing, and deploying long-running, stateful agents."
+  },
+  "pdf_images/page4_img2.png": {
+    "alt": "Figure",
+    "caption": "",
+    "content_md": ""
+  },
+  "pdf_images/page5_img1.png": {
+    "alt": "AI interface with user prompt and response.",
+    "caption": "A screenshot of an AI interface with a user prompt requesting a brief on key AI trends, research, products, news, and policy—concise summaries only.",
+    "content_md": "- User prompt: Give me a brief on key AI trends, research, products, news, and policy—concise summaries only.\n- Agent response: Accessing Google Search."
+  },
+  "pdf_images/page5_img2.png": {
+    "alt": "GitHub repository page",
+    "caption": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+    "content_md": "- Langflow is a powerful tool for building and deploying AI-powered agents and workflows.\n- It has 71.5k stars on GitHub.\n- The repository contains various files and directories with commit messages indicating recent updates.\n- The repository has 405 watchers and 6.8k forks."
+  },
+  "pdf_images/page6_img1.png": {
+    "alt": "LangGraph Platform and Components Diagram",
+    "caption": "A diagram illustrating the components of the LangGraph platform, including LangSmith, LangChain, LangGraph, and Integrations.",
+    "content_md": "- LangGraph Platform: Commercial\n- Integrations: Open Source Software (OSS)\n- LangChain: OSS\n- LangGraph: OSS\n- LangSmith: Debugging, Playground, Prompt Management, Annotation, Testing, Monitoring"
+  },
+  "pdf_images/page6_img2.png": {
+    "alt": "LangChain Sandbox",
+    "caption": "Run untrusted Python in your AI Agents",
+    "content_md": "LangChain Sandbox lets you safely run untrusted Python in your AI agents! Built on Pyodide (Python in WebAssembly), LangChain Sandbox lets you execute code securely:\n\n- Isolated runtime with configurable permissions\n- No Docker or remote code execution required\n- Supports session-based state persistence\n\nCheck out the examples (open-source): https://github.com/langchain-ai/langchain-sandbox/tree/main/examples"
+  },
+  "pdf_images/page7_img1.png": {
+    "alt": "Figure",
+    "caption": "",
+    "content_md": ""
+  },
+  "pdf_images/page7_img2.png": {
+    "alt": "DeerFlow video intro",
+    "caption": "Deep Research at Your Fingertips. Meet DeerFlow, your ultimate Deep Research assistant. With powerful tools like search engines, web crawlers, Python and MCP services, it provides instant insights, comprehensive reports, or even captivating podcasts.",
+    "content_md": "- Deep Research at Your Fingertips\n- Meet DeerFlow, your ultimate Deep Research assistant\n- Powerful tools: search engines, web crawlers, Python, MCP services\n- Instant insights, comprehensive reports, captivating podcasts\n- Get Started / Learn More"
+  },
+  "pdf_images/page7_img3.png": {
+    "alt": "Deployment and Configuration Diagram",
+    "caption": "A diagram illustrating the deployment and configuration setup for a full-stack application with Docker, package management, and development tools.",
+    "content_md": "- **Production Deployment**\n  - `docker-compose.yml`\n  - Full Stack\n  - Dockerfile\n    - `deer-flow-api`\n    - Port 8000\n  - web/Dockerfile\n    - Next.js App\n    - Port 3000\n  - .env\n    - API Keys & Settings\n  - conf.yaml\n    - LLM Configuration\n\n- **Package Management**\n  - uv\n  - `pyproject.toml`\n    - Python Dependencies\n  - pnpm\n  - `package.json`\n    - Node.js Dependencies\n\n- **Development**\n  - Local Development\n  - `bootstrap.sh -d`\n  - LangGraph Studio\n  - `langgraph dev`\n    - Port 2024\n  - `langgraph.json`\n    - Studio Configuration"
+  },
+  "pdf_images/page8_img1.png": {
+    "alt": "Figure",
+    "caption": "",
+    "content_md": ""
+  }
+}

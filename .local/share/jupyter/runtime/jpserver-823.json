@@ -1,0 +1,13 @@
+{
+  "base_url": "/jupyter/",
+  "hostname": "0.0.0.0",
+  "password": false,
+  "pid": 823,
+  "port": 8888,
+  "root_dir": "/root",
+  "secure": false,
+  "sock": "",
+  "token": "jupyter-autodl-container-cfec4e8e00-8601215e-bc4e34c5516ca480b8c7e772e243bdfc7de87589cd03044b0ba63352667d8d6a9",
+  "url": "http://autodl-container-9a1644aa0c-64b5ed4f:8888/jupyter/",
+  "version": "2.16.0"
+}

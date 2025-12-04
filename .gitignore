@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Logs
+*.log
+*.out
+
+# Images
+*.jpg
+*.png
+*.pdf
+
+# Cache directories
+.cache/
+.trae-aicc/
+.trae-cn/
+.trae-cn-server/
+.nv/
+.paddlex/
+.modelscope/
+.triton/
+
+# Conda
+miniconda3/
+.conda/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Output files
+out.md
+output.md
+output_augmented.md
+
+# Temporary directories
+autodl-tmp/
+conver2image/
+pdf_images/
+workspace/
+workspace_image/
+nltk_data/
+
+# SSH
+.ssh/
+
+# Other
+*.zcompdump
+.viminfo
+.bash_history
